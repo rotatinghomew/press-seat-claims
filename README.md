@@ -4,6 +4,8 @@
 
 使用 Node.js 22.23.4，运行 `npm test` 校验资料、签名和本地来源接口。运行 `npm start` 在 127.0.0.1:4100 提供只读资料接口，端口可由 `PORT` 调整。整个资料服务只需要 Node.js 自带模块。
 
+`GET /healthz` 在资料和公钥加载完成、服务可接收请求时返回 HTTP 200，响应的 `status` 为 `ready`。
+
 `GET /catalog` 返回基础资料。 `GET /events` 返回按到达顺序列出的来源消息，可用 `at` 查询截至指定到达时刻的资料。消息包含 `arrived_at`、来源 `issuer`、类型 `kind`、消息编号 `id`、事实对象 `claims` 及对应的签名封装 `proof`。外部消息编号只在同一来源内使用。时间字段为来源声明，消息到达时刻和其所述业务时刻分别保留。公开测试密钥在 `data/keys.json`。签名封装采用 Ed25519 Compact JWS，头中的 `kid` 指向对应来源公钥，载荷与消息事实及来源关联；它证明该合成消息来源，交付端仍可自行提供真实结果。
 
 consoles 列分别是登记终端、辖区、启用和停止时刻。allotments 是通讯社、采访区、轮次和同时在用额度。assignment 与 assignment-withdrawal 是通讯社事实。entry-receipt 表示终端已核记现场签入，accepted_at 是进入时刻；exit-receipt 由相同入口登记，left_at 是现场离开时刻。
