@@ -1,0 +1,22 @@
+{
+  "paper-a": {
+    "crv": "Ed25519",
+    "x": "p-P9KA-cfP0USOkUrbDWDP0TyP2IAUs0Inpco94KJlg",
+    "kty": "OKP"
+  },
+  "east-door": {
+    "crv": "Ed25519",
+    "x": "_w_vIFcPA-E6Un1CUIa3cyGw2ycm9WAprkVoHjB6BJE",
+    "kty": "OKP"
+  },
+  "side-door": {
+    "crv": "Ed25519",
+    "x": "yQyzZV9cwXAu8pOYtMtJh-2nzj1FG8vh9vomAbH80aI",
+    "kty": "OKP"
+  },
+  "new-side": {
+    "crv": "Ed25519",
+    "x": "kH4uL_Rx_ENszSmg8kXZmL2c8BQovgs6gG0zksv6v60",
+    "kty": "OKP"
+  }
+}

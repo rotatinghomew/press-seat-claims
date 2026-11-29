@@ -1,0 +1,192 @@
+{
+  "facts": {
+    "people": [
+      [
+        "p-1",
+        "paper-a",
+        "reporter-1"
+      ],
+      [
+        "p-2",
+        "paper-a",
+        "reporter-2"
+      ],
+      [
+        "p-3",
+        "paper-a",
+        "reporter-3"
+      ],
+      [
+        "p-4",
+        "paper-b",
+        "reporter-4"
+      ]
+    ],
+    "consoles": [
+      [
+        "east-door",
+        "mixed-e",
+        0,
+        80
+      ],
+      [
+        "side-door",
+        "mixed-e",
+        0,
+        55
+      ],
+      [
+        "new-side",
+        "mixed-e",
+        55,
+        100
+      ],
+      [
+        "west-door",
+        "mixed-w",
+        0,
+        100
+      ]
+    ],
+    "allotments": [
+      [
+        "paper-a",
+        "mixed-e",
+        "relay-final",
+        1
+      ],
+      [
+        "paper-b",
+        "mixed-e",
+        "relay-final",
+        2
+      ],
+      [
+        "paper-a",
+        "mixed-w",
+        "relay-final",
+        1
+      ]
+    ],
+    "rounds": [
+      [
+        "mixed-e",
+        "relay-final",
+        30,
+        85
+      ],
+      [
+        "mixed-w",
+        "relay-final",
+        34,
+        90
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 29,
+      "issuer": "paper-a",
+      "kind": "assignment",
+      "id": "j-1",
+      "claims": {
+        "person": "p-1",
+        "round": "relay-final",
+        "area": "mixed-e"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InBhcGVyLWEifQ.eyJpc3MiOiJwYXBlci1hIiwicmVmIjoiai0xIiwia2luZCI6ImFzc2lnbm1lbnQiLCJwZXJzb24iOiJwLTEiLCJyb3VuZCI6InJlbGF5LWZpbmFsIiwiYXJlYSI6Im1peGVkLWUifQ.tpxy2j9vD6kbkAGnE41UFCwwhodRrXI_7pD4WE7_Pqz9cotMvoQ15ci3V8k7_okUBeIPuU0lYtLBnAnwguLRBw"
+    },
+    {
+      "arrived_at": 29,
+      "issuer": "paper-a",
+      "kind": "assignment",
+      "id": "j-2",
+      "claims": {
+        "person": "p-2",
+        "round": "relay-final",
+        "area": "mixed-e"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InBhcGVyLWEifQ.eyJpc3MiOiJwYXBlci1hIiwicmVmIjoiai0yIiwia2luZCI6ImFzc2lnbm1lbnQiLCJwZXJzb24iOiJwLTIiLCJyb3VuZCI6InJlbGF5LWZpbmFsIiwiYXJlYSI6Im1peGVkLWUifQ.tPc_qWr8OgVZuugSMffRqf4Nvy74BFPkduzsoprEk0SJ7DrYHGwKC_M8xqBlYRmskEMHBRLzpL0X-OFExybSDA"
+    },
+    {
+      "arrived_at": 38,
+      "issuer": "east-door",
+      "kind": "seat-request",
+      "id": "s-1",
+      "claims": {
+        "person": "p-1",
+        "org": "paper-a",
+        "round": "relay-final"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVhc3QtZG9vciJ9.eyJpc3MiOiJlYXN0LWRvb3IiLCJyZWYiOiJzLTEiLCJraW5kIjoic2VhdC1yZXF1ZXN0IiwicGVyc29uIjoicC0xIiwib3JnIjoicGFwZXItYSIsInJvdW5kIjoicmVsYXktZmluYWwifQ.5Eq5vHNHSuTQ5abzlQeZMHjMlE6LAXcj0sEn7HRCkZeRQqPmgCluIDQBpC2ds6f1DxUM4mCtxuMI3xiBdUdmDA"
+    },
+    {
+      "arrived_at": 38,
+      "issuer": "side-door",
+      "kind": "seat-request",
+      "id": "s-2",
+      "claims": {
+        "person": "p-2",
+        "org": "paper-a",
+        "round": "relay-final"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InNpZGUtZG9vciJ9.eyJpc3MiOiJzaWRlLWRvb3IiLCJyZWYiOiJzLTIiLCJraW5kIjoic2VhdC1yZXF1ZXN0IiwicGVyc29uIjoicC0yIiwib3JnIjoicGFwZXItYSIsInJvdW5kIjoicmVsYXktZmluYWwifQ.7Trw8fBg7_3qMs1KKTtDMUKdtNFRjncBovW7kn6DRMR2Xwdxzxjq0gjmx7IO5gBUAfEGrx-k6PaIeX-FtZRWAw"
+    },
+    {
+      "arrived_at": 48,
+      "issuer": "paper-a",
+      "kind": "assignment-withdrawal",
+      "id": "w-1",
+      "claims": {
+        "assignment": "j-1"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InBhcGVyLWEifQ.eyJpc3MiOiJwYXBlci1hIiwicmVmIjoidy0xIiwia2luZCI6ImFzc2lnbm1lbnQtd2l0aGRyYXdhbCIsImFzc2lnbm1lbnQiOiJqLTEifQ.FxN9b06OG7hHXyfurrDC8wZC3Kl5TUMBL-tKjlilkRaJKoGvmq9tMFllT1JncLzqzxHRCbStrzKrolnN6TNVDg"
+    },
+    {
+      "arrived_at": 50,
+      "issuer": "east-door",
+      "kind": "entry-receipt",
+      "id": "a-1",
+      "claims": {
+        "request": "s-1",
+        "accepted_at": 45
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVhc3QtZG9vciJ9.eyJpc3MiOiJlYXN0LWRvb3IiLCJyZWYiOiJhLTEiLCJraW5kIjoiZW50cnktcmVjZWlwdCIsInJlcXVlc3QiOiJzLTEiLCJhY2NlcHRlZF9hdCI6NDV9.uTmN_JRNuxwJDitqQeZNE0gtQl5ACbDhLnQY1gpQuczQxHyWy6ZlC3MynrlbHgLVdjq9RTZDM3A1EdKyb2giCA"
+    },
+    {
+      "arrived_at": 62,
+      "issuer": "east-door",
+      "kind": "exit-receipt",
+      "id": "l-1",
+      "claims": {
+        "entry": "a-1",
+        "left_at": 60
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVhc3QtZG9vciJ9.eyJpc3MiOiJlYXN0LWRvb3IiLCJyZWYiOiJsLTEiLCJraW5kIjoiZXhpdC1yZWNlaXB0IiwiZW50cnkiOiJhLTEiLCJsZWZ0X2F0Ijo2MH0.kzoHR7j2LHraR7ljc7AngobbYAQpp29tRYIh9CnWkGHui5HpyfQweACF34ODPZcxQMaDo_jN0h7b8F0yG8voDg"
+    },
+    {
+      "arrived_at": 64,
+      "issuer": "paper-a",
+      "kind": "assignment",
+      "id": "j-3",
+      "claims": {
+        "person": "p-3",
+        "round": "relay-final",
+        "area": "mixed-e"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InBhcGVyLWEifQ.eyJpc3MiOiJwYXBlci1hIiwicmVmIjoiai0zIiwia2luZCI6ImFzc2lnbm1lbnQiLCJwZXJzb24iOiJwLTMiLCJyb3VuZCI6InJlbGF5LWZpbmFsIiwiYXJlYSI6Im1peGVkLWUifQ.csVdwNKHeDXnU4bHuOn4S_xkq1R22Hy6kLNI8PWcdqmlri6qFEcsCvd8lJqXbCMLMvYECb9LlFSPDTeSA8DwAw"
+    },
+    {
+      "arrived_at": 66,
+      "issuer": "new-side",
+      "kind": "seat-request",
+      "id": "s-3",
+      "claims": {
+        "person": "p-2",
+        "org": "paper-a",
+        "round": "relay-final"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Im5ldy1zaWRlIn0.eyJpc3MiOiJuZXctc2lkZSIsInJlZiI6InMtMyIsImtpbmQiOiJzZWF0LXJlcXVlc3QiLCJwZXJzb24iOiJwLTIiLCJvcmciOiJwYXBlci1hIiwicm91bmQiOiJyZWxheS1maW5hbCJ9.pvekJFVNe4JgcDoyqh_MFvyRQRCvxLusi7Gl_t7lpFxJTj9vYfWTZYU7Pf3HDegcv5E_Qnmr2HqbyzZwnaPzBw"
+    }
+  ]
+}
